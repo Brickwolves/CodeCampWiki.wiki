@@ -1,0 +1,155 @@
+## Auto
+
+**Robot spins around in circles instead of following directions**
+
+Check axesOrder under IMU class in getAngle() method.
+
+**Robot does not turn, only drives and strafes**
+
+Update gyro in your turn loop
+
+**One line of Auto doesn't run**
+
+Check Margin of Error in Strafe()
+
+**Auto pauses randomly**
+
+
+**Weird turn at the end of strafe commands**
+
+
+
+## TeleOp
+
+**PID is nonexistant turning one way**
+
+rateOfChange needs to be absolute valued
+
+**PID turns and then waits and then PID activates**
+
+Change rate of change number to lower
+
+**Robot does not follow controller, instead drives as though it were an auto**
+
+Make sure you're not accidentally running an auto.
+
+
+**`IndexOutOfBoundsException` Error**
+
+IDK
+
+**Driver oriented steering causes robot to drive regularly when facing forward but inverted when facing to the side**
+
+Change the gyro rawAngle()'s output to 360 - getAngle().
+
+**Driver Oriented Steering is wonky**
+
+Make sure you update gyro
+
+Check axesOrder under IMU class in getAngle() method.
+
+**Robot jumps around and switches directions rapidly**
+
+I have no idea.
+
+**Controller commands not doing anything**
+
+Make sure you are using the updateController() method somewhere in your loop for both controllers.
+
+**PID causes robot to just spin in circles**
+
+Negativeify PID values
+
+**Robot occasionally spins in a wide circle and no controller input registers**
+
+Make sure USB attachments are firmly plugged in
+
+**Robot disconnects from phone, gets more frequent the longer it runs**
+
+Check to make sure you don't have unnecessary sensors, especially the camera running, this could cause a memory leak
+
+## Other
+
+**Robot spins in a circle when turned on**
+
+In the gyro class set rawAngle()'s return statement to IMU.getAngle() +/- whatever the degree of the turn is.
+
+**`NullPointerException` Error**
+
+Check to see if you call a variable that has not been assigned to a value.
+
+**Any error when compiling regarding Gradle**
+
+Click the elephant button in the top right of Android Studio.
+
+**`Unknown host 'repo.maven.apache.org: nodename nor servname provided, or not known'. You may need to adjust the proxy settings in Gradle` Error**
+
+Go online and build code then connect to robot and install
+
+**`Could not resolve all files for configuration ':FtcDashboard:detachedConfiguration3'` Error**
+
+In the build.gradle file change node version to the most recent version and add the line `distBaseUrl = "https://nodejs.org/dist"`.
+
+**`A problem occurred evaluating project ':FtcDashboard'.` Error**
+
+Unsure as to what causes it or how to fix it
+
+**`This version of the Android Studio plugin for IntelliJ IDEA (or Android Studio) cannot open this project please retry with version 2020.3.1 or newer` Error**
+
+Delete and Redownload Android Studio.
+
+**When syncing `Deprecated Gradle features were used in this build, making it incompatible with Gradle 8.0.
+Use '--warning-mode all' to show the individual deprecation warnings.` appears**
+
+IDK
+
+**`IllegalArgumentException - Unable to find a hardware device` Error**
+
+Check configuration to make sure the device in question is configured correctly.
+See Control Hub does not detect Expansion Hub
+
+**Control Hub does not detect Expansion Hub**
+
+Check RS485 Cables (Blue and white things that connect the Control hub and the Expansion hub)
+
+
+**ADB is being stupid**
+
+If it's the first time you've done this since New Years, DM Collin or Oliver because that's crazy, if it isn't - or if it is - restart the computer or hit the red x in the top left of the window, click on your project, and keep doing this until the bar at the top says no devices rather than being gray and saying loading devices.
+
+**Anything with the gyro being weird**
+
+Make sure you have gyro.update in loop
+
+**`Java IDE out of Memory` error**
+
+Sync and update gradle
+
+**Color Sensor counts up only for a period of time**
+
+I don't know
+
+## Collin's guide to troubleshooting
+
+**Step 1**
+
+Check Wires
+
+**Step 2**
+
+Update Statements
+
+**Step 3**
+
+Add Telemetry
+
+**Step 4**
+
+Inverse Everything
+
+
+
+
+
+
+
