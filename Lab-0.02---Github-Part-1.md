@@ -32,7 +32,16 @@ What does it mean to **pull** a repository. Pulling means retrieving a repositor
 ![image](https://user-images.githubusercontent.com/56227725/176973086-0beefa60-8ace-45fc-83d9-1c9ae58890a6.png)
 
 
+## Github Desktop
+
+Github Desktop is an application that gives you MOST of Git's features but with an actual user interface. It's also a bit more beginner-friendly. 
+1. Open Github Desktop and sign in
+2. In the top left, click File > Clone 
+
+
+
 ## Git Command-Line-Interface (CLI)
+
 1. Open up a terminal or command prompt on your computer (you can do it by searching in Spotlight or the Start menu for mac and windows respectively)
 2. You can invoke git commands by using the prefix **git**
 
@@ -43,9 +52,7 @@ What does it mean to **pull** a repository. Pulling means retrieving a repositor
 	2. Type in `ls` to list your files in that directory. 
 	3. Once you're done, please 'cd' to the Documents/Github by typing in the following: `cd ~/Document/Github`.
 
-
-## Github Desktop
-
+![image](https://user-images.githubusercontent.com/90477271/177354149-31cbb6ad-9f3a-4f45-ab7e-e44bf6787411.png)
 
 
 
