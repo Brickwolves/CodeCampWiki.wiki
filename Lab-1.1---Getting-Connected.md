@@ -1,5 +1,5 @@
 # General Setup
-There are two important components to controlling your robot: a **Robot Controller (RC)** and a **Driver Station**. The RC is the brain of the robot. Programmers upload code to the RC, and, potentially with an Expansion Hub, plug in the motors and other necessary hardware. Meanwhile, the Driver Station wirelessly connects to the RC and allows users to control the RC with a game controller (such as an xbox controller). There are two methods of achieving this connection. 
+There are two important components to controlling your robot: a **Robot Controller (RC)** and a **Driver Station**. The RC is the brain of the robot. Programmers upload code to the RC to control the plugged-in motors and other necessary hardware. Meanwhile, the Driver Station wirelessly connects to the RC and allows users to control the RC with a game controller (such as an xbox controller). There are two methods of achieving this connection. 
 
 ## Method 1
 We use a Rev Control Hub as the RC, and an android phone as the driver station. The Rev Control Hub is secured onto the robot chassis and hardware (such as motors or an Expansion Hub) is plugged into the Control Hub. The android phone connects to the Rev Control Hub and we plug an Xbox controller into the android phone to control the robot.
@@ -37,5 +37,3 @@ Usually, you can just open up Android Studio to your repository, and connect wir
 6. Click the green arrow in the top right to upload your code to the robot
 
 If you've uploaded to your robot once, then you may skip step 2. You'll be able to connect to the robot wirelessly from now on.
-
-
