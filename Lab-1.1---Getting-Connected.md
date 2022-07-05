@@ -38,9 +38,4 @@ Usually, you can just open up Android Studio to your repository, and connect wir
 
 If you've uploaded to your robot once, then you may skip step 2. You'll be able to connect to the robot wirelessly from now on.
 
-# Hardware maps
-# How to use the driver station and Rev Control Hub (rev control hub tutorial video?)
-Familiarity w/ PlugIns
-ADB by Yury Polek
-Configuring motors
-Physical Plugging in of wires
+
