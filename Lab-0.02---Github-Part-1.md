@@ -35,8 +35,14 @@ What does it mean to **pull** a repository. Pulling means retrieving a repositor
 ## Github Desktop
 
 Github Desktop is an application that gives you MOST of Git's features but with an actual user interface. It's also a bit more beginner-friendly. 
+
+![Github Desktop Clone](https://user-images.githubusercontent.com/90477271/177367287-ab059581-9933-4f61-aac0-77d9c27967bb.png)
+
 1. Open Github Desktop and sign in
-2. In the top left, click File > Clone 
+2. In the top left, click File > Clone Repository
+3. Assuming you've signed in, you should see your repository appear under **Your repositories**. Please click the one labeled: **\<your-username\>/CodeCamp22**. 
+4. Click **Clone**
+5. Then you can open Android Studio and open your project
 
 
 
