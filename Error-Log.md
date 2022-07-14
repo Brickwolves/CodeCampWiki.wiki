@@ -119,7 +119,7 @@ If it's the first time you've done this since New Years, DM Collin or Oliver bec
 
 **`Build cancelled while executing task ':FtcDashboard:yarn_build'` Error**
 
-Idk yet
+Check for Null Pointer exception causing problems and inheritance things.
 
 **Anything with the gyro being weird**
 
