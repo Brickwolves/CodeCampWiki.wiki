@@ -118,6 +118,7 @@ Check RS485 Cables (Blue and white things that connect the Control hub and the E
 If it's the first time you've done this since New Years, DM Collin or Oliver because that's crazy, if it isn't - or if it is - restart the computer or hit the red x in the top left of the window, click on your project, and keep doing this until the bar at the top says no devices rather than being gray and saying loading devices.
 
 **`Build cancelled while executing task ':FtcDashboard:yarn_build'` Error**
+
 Idk yet
 
 **Anything with the gyro being weird**
