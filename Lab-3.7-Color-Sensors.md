@@ -1,0 +1,3 @@
+Adding sensors to your robots allows enhancements in almost all areas. The more a robot has sensors the more it can do autonomously, both in auto and teleOp. In auto this allows for the robot to do different things depending on its surroundings and in TeleOp it means that there is less the drivers have to do manually. One of the most common sensors is a color sensor. A color sensor, as the name would suggest, senses the color of whatever is directly in front of it. 
+
+The sensors we use are [Rev V3 Color Sensors](revrobotics.com/rev-31-1557/). These sensors can sense up to 10mm in front of them and return four values, Red, Green, Blue and Alpha. Each of these values is returned in a number up to 255 as an int. 
