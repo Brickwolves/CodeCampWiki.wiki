@@ -68,6 +68,11 @@ Make sure USB attachments are firmly plugged in
 
 Check to make sure you don't have unnecessary sensors, especially the camera running, this could cause a memory leak
 
+
+**Robot will only drive and strafe while turning**
+
+
+
 ## Other
 
 **Robot spins in a circle when turned on**
