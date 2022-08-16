@@ -138,6 +138,17 @@ Sync and update gradle
 
 I don't know
 
+**``Could not find org.nodejs:node:12.13.0.`` Error**
+
+Make sure FTC Dashboard is a dependency not a module, do that by 
+1. delete ftcDashboard from settings.gradle 
+2. follow basic instructions here https://acmerobotics.github.io/ftc-dashboard/gettingstarted
+3. Delete implementation project(':FtcDashboard') in build.dependencies.gradle
+
+**Out Of Memory Errors**
+Add org.gradle.jvmargs=-Xmx2048m to gradle.properties
+
+
 ## Collin's guide to troubleshooting
 
 **Step 1**
