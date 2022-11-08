@@ -17,6 +17,12 @@ Check Margin of Error in Strafe()
 
 **Weird turn at the end of strafe commands**
 
+### Odometry
+
+**Robot overshoots target**
+
+Decrease kV value in Drive Constants
+
 
 
 ## TeleOp
