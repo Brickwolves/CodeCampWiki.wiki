@@ -19,6 +19,11 @@ Check Margin of Error in Strafe()
 
 ### Odometry
 
+**X and Y headings change very slightly but not nearly enough**
+
+Make sure that the pods are plugged in and that you have the right name for them in the configuration
+They should have the same name as the motor where the encoder is plugged in.
+
 **Robot overshoots target**
 
 Decrease kV value in Drive Constants
