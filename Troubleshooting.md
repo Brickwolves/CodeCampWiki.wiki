@@ -32,6 +32,10 @@ Decrease kV value in Drive Constants
 
 ## TeleOp
 
+**Spin move!!!!**
+
+idk
+
 **PID is nonexistant turning one way**
 
 rateOfChange needs to be absolute valued
