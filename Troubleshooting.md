@@ -1,5 +1,9 @@
 ## Auto
 
+**``hardwareMap.getAll`` Error**
+
+Make sure `setOpMode(this)` comes before any Hardware Map calls
+
 **Robot spins around in circles instead of following directions**
 
 Check axesOrder under IMU class in getAngle() method.
