@@ -35,6 +35,9 @@ Welcome to the Waring Robotics Code Camp Wiki! Here you can find all our syllabu
   - Designing autos
 
 the clues are still easy
+
 so while you can, savor it
+
 you'll find the next one
+
 in the microsoft...
