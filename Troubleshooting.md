@@ -1,5 +1,9 @@
 ## Auto
 
+**Null Pointer Exception on AprilTag.range**
+
+Add tag to tag library
+
 **``hardwareMap.getAll`` Error**
 
 Make sure `setOpMode(this)` comes before any Hardware Map calls
