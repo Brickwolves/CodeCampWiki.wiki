@@ -179,7 +179,7 @@ Add org.gradle.jvmargs=-Xmx2048m to gradle.properties
 
 the compile keyword was replaced with the word implementation so just swap it out for that
 
-##Updating SDK
+## Updating SDK
 
 **Step 1**
 
@@ -195,11 +195,11 @@ run 'git pull upstream master'
 
 **Errors**
 
-`fatal: Need to specify how to reconcile divergent branches.'
+*`fatal: Need to specify how to reconcile divergent branches.'*
 
 run 'git config pull.rebase false'
 
-'fatal: refusing to merge unrelated histories'
+*'fatal: refusing to merge unrelated histories'*
 
 idk yet
 
