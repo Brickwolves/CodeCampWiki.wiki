@@ -98,6 +98,10 @@ Check to make sure you don't have unnecessary sensors, especially the camera run
 
 ## Other
 
+**Gyro is always returning 0**
+
+This probably means you're on the old gyro, the BN00 whatever, make sure gyro class has BH16 or something and then update control hub
+
 **Robot spins in a circle when turned on**
 
 In the gyro class set rawAngle()'s return statement to IMU.getAngle() +/- whatever the degree of the turn is.
