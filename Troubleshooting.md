@@ -201,7 +201,7 @@ run 'git config pull.rebase false'
 
 *'fatal: refusing to merge unrelated histories'*
 
-idk yet
+This is because you made the repo from a template. Repeat the pull --allow-unrelated-histories and then accept all remote from github desktop
 
 
 ## Collin's guide to troubleshooting
