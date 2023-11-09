@@ -193,6 +193,10 @@ if you don't have a remote present (typically upstream) pointing towards https:/
 
 run 'git pull upstream master'
 
+**Step 4**
+
+Add back all missing dependencies
+
 **Errors**
 
 *`fatal: Need to specify how to reconcile divergent branches.'*
