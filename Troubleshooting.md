@@ -38,7 +38,11 @@ Decrease kV value in Drive Constants
 
 **Robot just drives in direction of coordinate blindly**
 
-idk
+Make sure loop is updating, inverse motors maybe but be careful with that
+
+**Robot X,Y changes when turning**
+
+Check offsets
 
 
 ## TeleOp
