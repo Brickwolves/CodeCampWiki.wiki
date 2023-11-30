@@ -36,6 +36,9 @@ They should have the same name as the motor where the encoder is plugged in.
 
 Decrease kV value in Drive Constants
 
+**Robot just drives in direction of coordinate blindly**
+
+idk
 
 
 ## TeleOp
