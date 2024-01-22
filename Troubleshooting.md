@@ -182,6 +182,11 @@ Make sure FTC Dashboard is a dependency not a module, do that by
 **Out Of Memory Errors**
 Add org.gradle.jvmargs=-Xmx2048m to gradle.properties
 
+**``Cannot Snapshot``**
+
+IDK, smth about gradle files
+MAYBE: Try deleting .gradle file in Users and redownloading gradle
+
 **``could not find method compile() for arguments`` Error when syncing gradle**
 
 the compile keyword was replaced with the word implementation so just swap it out for that
