@@ -184,6 +184,12 @@ Add org.gradle.jvmargs=-Xmx2048m to gradle.properties
 
 **``Cannot Snapshot``**
 
+No idea
+
+**Opmode Stuck in Stop error**
+
+somewhere in auto a while loop is taking if(OpmodeIsActive()) as a paremeter
+
 
 **``could not find method compile() for arguments`` Error when syncing gradle**
 
