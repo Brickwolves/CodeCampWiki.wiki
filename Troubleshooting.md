@@ -184,8 +184,6 @@ Add org.gradle.jvmargs=-Xmx2048m to gradle.properties
 
 **``Cannot Snapshot``**
 
-IDK, smth about gradle files
-MAYBE: Try deleting .gradle file in Users and redownloading gradle
 
 **``could not find method compile() for arguments`` Error when syncing gradle**
 
