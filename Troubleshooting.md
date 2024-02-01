@@ -1,5 +1,9 @@
 ## Auto
 
+**Motors don't move in strafe method**
+
+I think: Make sure you do ``Motor.setMode(RUN_WITHOUT_ENCODER);`` before you use it and after ``STOP_AND_RESET_ENCODER;``
+
 **Null Pointer Exception on AprilTag.range**
 
 Add tag to tag library
