@@ -4,6 +4,10 @@
 
 I think: Make sure you do ``Motor.setMode(RUN_WITHOUT_ENCODER);`` before you use it and after ``STOP_AND_RESET_ENCODER;``
 
+**Auto just loops**
+
+Make sure you have ``while(!OpmodeIsActive)`` and not ``while(OpModeIsActive)``
+
 **Null Pointer Exception on AprilTag.range**
 
 Add tag to tag library
