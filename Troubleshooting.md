@@ -113,6 +113,10 @@ Check to make sure you don't have unnecessary sensors, especially the camera run
 
 ## Other
 
+**Null Object Reference On HardwareMap**
+
+Call SetOpMode(this) before Hardware Map calls
+
 **Gyro is always returning 0**
 
 This probably means you're on the old gyro, the BN00 whatever, make sure gyro class has BH16 or something and then update control hub
