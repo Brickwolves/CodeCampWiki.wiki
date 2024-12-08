@@ -227,7 +227,8 @@ run 'git pull upstream master'
 
 **Step 4**
 
-Add back all missing dependencies
+Add back all missing dependencies especially this one [(Dashboard)](https://acmerobotics.github.io/ftc-dashboard/gettingstarted)
+
 
 **Errors**
 
