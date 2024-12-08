@@ -113,6 +113,10 @@ Check to make sure you don't have unnecessary sensors, especially the camera run
 
 ## Other
 
+**bad object refs/remotes/origin/main**
+
+Not sure yet, delete and redownload android studio
+
 **Null Object Reference On HardwareMap**
 
 Call SetOpMode(this) before Hardware Map calls
